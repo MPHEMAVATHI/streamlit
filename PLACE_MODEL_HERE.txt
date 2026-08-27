@@ -1,0 +1,31 @@
+PLACEHOLDER FILE — NOT A REAL MODEL
+====================================
+
+The actual trained model file is too large to include in this repository
+/ ZIP archive (Keras .h5 model files with an Xception backbone are
+typically 80-100+ MB, and GitHub as well as this delivery channel have
+file size limits).
+
+To run this application, you must place your trained model file here:
+
+    model/lung_cancer_xception_93_model.h5
+
+Steps:
+
+1. Train the model (see the "Model Architecture" and "Dataset
+   Information" sections of the README), or obtain a copy of the
+   already-trained lung_cancer_xception_93_model.h5 file.
+2. Copy that file into this "model" folder.
+3. Make sure the filename matches exactly:
+       lung_cancer_xception_93_model.h5
+4. Delete this placeholder file (optional, but recommended once the
+   real model is in place).
+5. Run the Streamlit app:
+       streamlit run app.py
+
+If this file is missing or misnamed, the application will display:
+
+    "Trained model not found. Please place
+     lung_cancer_xception_93_model.h5 inside the model folder."
+
+See the main README.md for full setup instructions.
